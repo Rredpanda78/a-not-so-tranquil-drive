@@ -1,0 +1,236 @@
+{
+ "id": "muscle",
+ "kind": "classic muscle car",
+ "source": {
+  "file": "muscle-car.glb",
+  "facesOriginal": 1923948,
+  "bodyFacesAfterCut": 1545913,
+  "scale": 5.0,
+  "fwdAxisInSource": "-Y (Blender import frame)"
+ },
+ "axes": "glTF: +Y up, +Z = car front, +X = car left (right-handed, metres). Origin = (track centre, ground, wheelbase centre). Wheel nodes wheel_FL(+X,+Z) wheel_FR(-X,+Z) wheel_RL(+X,-Z) wheel_RR(-X,-Z) sit at the axle centre, unrotated: spin about local X, steer about local Y. LOD meshes are children: body/body_LOD0..2 and wheel_XX/wheel_XX_LOD0..2 (all exported visible; show one LOD per group).",
+ "length": 5.0,
+ "width": 2.0952,
+ "height": 1.4013,
+ "bodyWidthNoMirrors": 1.9513,
+ "bounds": {
+  "min": [
+   -1.049,
+   -0.0003,
+   -2.5205
+  ],
+  "max": [
+   1.0462,
+   1.401,
+   2.4795
+  ]
+ },
+ "wheelbase": 2.8957,
+ "trackFront": 1.5749,
+ "trackRear": 1.5654,
+ "frontAxleZ": 1.4478,
+ "rearAxleZ": -1.4478,
+ "wheels": {
+  "FL": {
+   "node": "wheel_FL",
+   "position": [
+    0.7878,
+    0.3614,
+    1.448
+   ],
+   "radius": 0.3612,
+   "radiusFit": 0.356,
+   "width": 0.3431,
+   "treadWidth": 0.28,
+   "facesFullRes": 91419,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 91419,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 91419
+   }
+  },
+  "FR": {
+   "node": "wheel_FR",
+   "position": [
+    -0.787,
+    0.3617,
+    1.4477
+   ],
+   "radius": 0.3615,
+   "radiusFit": 0.3563,
+   "width": 0.3431,
+   "treadWidth": 0.28,
+   "facesFullRes": 94570,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 94570,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 94570
+   }
+  },
+  "RL": {
+   "node": "wheel_RL",
+   "position": [
+    0.7823,
+    0.3634,
+    -1.4478
+   ],
+   "radius": 0.3636,
+   "radiusFit": 0.3583,
+   "width": 0.3679,
+   "treadWidth": 0.34,
+   "facesFullRes": 95529,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 95529,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 95529
+   }
+  },
+  "RR": {
+   "node": "wheel_RR",
+   "position": [
+    -0.7831,
+    0.3631,
+    -1.4478
+   ],
+   "radius": 0.3634,
+   "radiusFit": 0.3579,
+   "width": 0.3647,
+   "treadWidth": 0.34,
+   "facesFullRes": 96517,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 96517,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 96517
+   }
+  }
+ },
+ "massKg": 1650,
+ "chassisBox": {
+  "center": [
+   -0.0,
+   0.8091,
+   -0.0236
+  ],
+  "halfExtents": [
+   0.9756,
+   0.5862,
+   2.4852
+  ],
+  "note": "placeholder box: body x/z 0.5-99.5 percentile (mirrors trimmed), bottom = underside between the axles, top = roof (incl. racks)"
+ },
+ "centerOfMass": {
+  "position": [
+   0.0,
+   0.516,
+   -0.0236
+  ],
+  "note": "suggested start value: on the centreline, 25% of the chassis box height above its bottom (kept low for stability), box centre fore/aft"
+ },
+ "faces": {
+  "body_LOD0": 40000,
+  "body_LOD1": 11999,
+  "body_LOD2": 2499,
+  "wheel_FL_LOD0": 1500,
+  "wheel_FL_LOD1": 399,
+  "wheel_FL_LOD2": 116,
+  "wheel_FR_LOD0": 1499,
+  "wheel_FR_LOD1": 400,
+  "wheel_FR_LOD2": 116,
+  "wheel_RL_LOD0": 1499,
+  "wheel_RL_LOD1": 399,
+  "wheel_RL_LOD2": 116,
+  "wheel_RR_LOD0": 1500,
+  "wheel_RR_LOD1": 400,
+  "wheel_RR_LOD2": 116
+ },
+ "facesTotalPerLod": {
+  "LOD0": 45998,
+  "LOD1": 13597,
+  "LOD2": 2963
+ },
+ "textures": [
+  {
+   "name": "muscle_car_3d_model_basecolor.jpg",
+   "source": [
+    4096,
+    4096
+   ],
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "muscle_car_3d_model_normal.png",
+   "source": [
+    4096,
+    4096
+   ],
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "muscle_car_3d_model_rm.jpg",
+   "source": [
+    4096,
+    4096
+   ],
+   "size": [
+    2048,
+    2048
+   ]
+  }
+ ],
+ "levelling": {
+  "pitchDeg": 0.009,
+  "rollDeg": 0.0,
+  "yawDeg": 0.016,
+  "corrected": false
+ },
+ "warnings": [],
+ "strayVerticesDeleted": 0,
+ "wheelDebrisRemoved": {
+  "FL": [
+   0,
+   0
+  ],
+  "FR": [
+   0,
+   0
+  ],
+  "RL": [
+   0,
+   0
+  ],
+  "RR": [
+   0,
+   0
+  ]
+ },
+ "license": "Tripo community model (Tripo community gallery, downloaded by the owner 2026-12-07). PRIVATE DEMO ONLY, NOT cleared for public release.",
+ "glbBytes": 3792864,
+ "renderPanels": [
+  "muscle_1_lod0.png",
+  "muscle_2_wheels_split.png",
+  "muscle_3_lod1.png",
+  "muscle_4_lod2.png",
+  "muscle_5_side_circles.png",
+  "muscle_6_rear_right_low.png",
+  "muscle_7_body_only_FL_arch.png",
+  "muscle_8_wheel_FL_inner.png"
+ ]
+}

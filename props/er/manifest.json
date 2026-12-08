@@ -1,0 +1,75 @@
+{
+ "note": "npm run erprops:drive 寫的，不要手改",
+ "files": [
+  {
+   "id": "er_deer",
+   "file": "deer.glb",
+   "src": "tripo5/animals/deer.glb"
+  },
+  {
+   "id": "er_seagull",
+   "file": "seagull.glb",
+   "src": "tripo5/animals/seagull_stand.glb"
+  },
+  {
+   "id": "er_seagull_fly",
+   "file": "seagull_fly.glb",
+   "src": "tripo5/animals/seagull_fly.glb"
+  },
+  {
+   "id": "er_orca",
+   "file": "orca.glb",
+   "src": "tripo5/ocean/orca.glb"
+  },
+  {
+   "id": "er_dog",
+   "file": "dog.glb",
+   "src": "tripo5/animals/yellow_dog.glb"
+  },
+  {
+   "id": "er_cruise_ship",
+   "file": "cruise_ship.glb",
+   "src": "ocean/cruise_ship.glb"
+  },
+  {
+   "id": "er_motor_yacht",
+   "file": "motor_yacht.glb",
+   "src": "city3/motor_yacht.glb"
+  },
+  {
+   "id": "er_super_yacht",
+   "file": "super_yacht.glb",
+   "src": "city3/super_yacht.glb"
+  },
+  {
+   "id": "er_snow_groomer",
+   "file": "snow_groomer.glb",
+   "src": "alpine4/snow_groomer.glb"
+  },
+  {
+   "id": "er_snowmobile",
+   "file": "snowmobile.glb",
+   "src": "alpine4/snowmobile.glb"
+  },
+  {
+   "id": "er_gondola_cabin",
+   "file": "gondola_cabin.glb",
+   "src": "snow3/lift_cabin.glb"
+  },
+  {
+   "id": "er_tripo_rock",
+   "file": "tripo_rock.glb",
+   "src": "forest/tripo_rock.glb"
+  },
+  {
+   "id": "er_tripo_log",
+   "file": "tripo_log.glb",
+   "src": "forest/tripo_log.glb"
+  },
+  {
+   "id": "er_tripo_stump",
+   "file": "tripo_stump.glb",
+   "src": "forest/tripo_stump.glb"
+  }
+ ]
+}

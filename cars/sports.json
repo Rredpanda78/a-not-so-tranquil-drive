@@ -1,0 +1,236 @@
+{
+ "id": "sports",
+ "kind": "mid-engine sports car",
+ "source": {
+  "file": "red-sports-car.glb",
+  "facesOriginal": 1894677,
+  "bodyFacesAfterCut": 1490967,
+  "scale": 4.5,
+  "fwdAxisInSource": "-X (Blender import frame)"
+ },
+ "axes": "glTF: +Y up, +Z = car front, +X = car left (right-handed, metres). Origin = (track centre, ground, wheelbase centre). Wheel nodes wheel_FL(+X,+Z) wheel_FR(-X,+Z) wheel_RL(+X,-Z) wheel_RR(-X,-Z) sit at the axle centre, unrotated: spin about local X, steer about local Y. LOD meshes are children: body/body_LOD0..2 and wheel_XX/wheel_XX_LOD0..2 (all exported visible; show one LOD per group).",
+ "length": 4.5,
+ "width": 2.2143,
+ "height": 1.2144,
+ "bodyWidthNoMirrors": 1.9811,
+ "bounds": {
+  "min": [
+   -1.1058,
+   -0.0003,
+   -2.0723
+  ],
+  "max": [
+   1.1085,
+   1.2141,
+   2.4277
+  ]
+ },
+ "wheelbase": 2.5445,
+ "trackFront": 1.7459,
+ "trackRear": 1.7173,
+ "frontAxleZ": 1.2723,
+ "rearAxleZ": -1.2723,
+ "wheels": {
+  "FL": {
+   "node": "wheel_FL",
+   "position": [
+    0.8734,
+    0.3397,
+    1.2723
+   ],
+   "radius": 0.3397,
+   "radiusFit": 0.3366,
+   "width": 0.2153,
+   "treadWidth": 0.22,
+   "facesFullRes": 100440,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 100440,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 100440
+   }
+  },
+  "FR": {
+   "node": "wheel_FR",
+   "position": [
+    -0.8725,
+    0.3393,
+    1.2722
+   ],
+   "radius": 0.3393,
+   "radiusFit": 0.336,
+   "width": 0.2151,
+   "treadWidth": 0.22,
+   "facesFullRes": 99563,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 99563,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 99563
+   }
+  },
+  "RL": {
+   "node": "wheel_RL",
+   "position": [
+    0.8582,
+    0.3403,
+    -1.2719
+   ],
+   "radius": 0.3406,
+   "radiusFit": 0.3371,
+   "width": 0.2698,
+   "treadWidth": 0.25,
+   "facesFullRes": 101435,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 101435,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 101435
+   }
+  },
+  "RR": {
+   "node": "wheel_RR",
+   "position": [
+    -0.8591,
+    0.3401,
+    -1.2726
+   ],
+   "radius": 0.3399,
+   "radiusFit": 0.3365,
+   "width": 0.2526,
+   "treadWidth": 0.25,
+   "facesFullRes": 102272,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 102272,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 102272
+   }
+  }
+ },
+ "massKg": 1450,
+ "chassisBox": {
+  "center": [
+   0.0012,
+   0.6645,
+   0.1686
+  ],
+  "halfExtents": [
+   0.9905,
+   0.5375,
+   2.2175
+  ],
+  "note": "placeholder box: body x/z 0.5-99.5 percentile (mirrors trimmed), bottom = underside between the axles, top = roof (incl. racks)"
+ },
+ "centerOfMass": {
+  "position": [
+   0.0,
+   0.3958,
+   0.1686
+  ],
+  "note": "suggested start value: on the centreline, 25% of the chassis box height above its bottom (kept low for stability), box centre fore/aft"
+ },
+ "faces": {
+  "body_LOD0": 39999,
+  "body_LOD1": 12000,
+  "body_LOD2": 2499,
+  "wheel_FL_LOD0": 1500,
+  "wheel_FL_LOD1": 399,
+  "wheel_FL_LOD2": 116,
+  "wheel_FR_LOD0": 1499,
+  "wheel_FR_LOD1": 400,
+  "wheel_FR_LOD2": 116,
+  "wheel_RL_LOD0": 1499,
+  "wheel_RL_LOD1": 400,
+  "wheel_RL_LOD2": 116,
+  "wheel_RR_LOD0": 1499,
+  "wheel_RR_LOD1": 400,
+  "wheel_RR_LOD2": 116
+ },
+ "facesTotalPerLod": {
+  "LOD0": 45996,
+  "LOD1": 13599,
+  "LOD2": 2963
+ },
+ "textures": [
+  {
+   "name": "red_sports_car_3d_model_basecolor.jpg",
+   "source": [
+    4096,
+    4096
+   ],
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "red_sports_car_3d_model_normal.png",
+   "source": [
+    4096,
+    4096
+   ],
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "red_sports_car_3d_model_rm.jpg",
+   "source": [
+    4096,
+    4096
+   ],
+   "size": [
+    2048,
+    2048
+   ]
+  }
+ ],
+ "levelling": {
+  "pitchDeg": 0.002,
+  "rollDeg": -0.009,
+  "yawDeg": 0.019,
+  "corrected": false
+ },
+ "warnings": [],
+ "strayVerticesDeleted": 0,
+ "wheelDebrisRemoved": {
+  "FL": [
+   0,
+   0
+  ],
+  "FR": [
+   0,
+   0
+  ],
+  "RL": [
+   0,
+   0
+  ],
+  "RR": [
+   0,
+   0
+  ]
+ },
+ "license": "Tripo community model (Tripo community gallery, downloaded by the owner 2026-12-07). PRIVATE DEMO ONLY, NOT cleared for public release.",
+ "glbBytes": 3969668,
+ "renderPanels": [
+  "sports_1_lod0.png",
+  "sports_2_wheels_split.png",
+  "sports_3_lod1.png",
+  "sports_4_lod2.png",
+  "sports_5_side_circles.png",
+  "sports_6_rear_right_low.png",
+  "sports_7_body_only_FL_arch.png",
+  "sports_8_wheel_FL_inner.png"
+ ]
+}

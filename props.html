@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>擺件相簿 — A not so tranquil drive</title>
+    <style>html,body{color:#26303a;background:#cfdde8;height:100%;margin:0;font-family:Microsoft JhengHei,Noto Sans TC,system-ui,sans-serif;overflow:hidden}canvas{display:block}#bar{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);z-index:10;background:#ffffffd1;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 10px;font-size:13px;display:flex;position:absolute;top:0;left:0;right:0}#bar b{margin-right:4px}#bar .sep{background:#b8c4cc;width:1px;height:20px;margin:0 4px}button{font:inherit;color:#26303a;cursor:pointer;background:#fff;border:1px solid #9fb0bc;border-radius:6px;padding:4px 10px}button.on{color:#fff;background:#2f5d7a;border-color:#2f5d7a}#info{z-index:10;white-space:pre-wrap;pointer-events:none;background:#ffffffdb;border-radius:8px;max-width:46vw;padding:8px 12px;font-size:12px;line-height:1.6;position:absolute;bottom:10px;left:10px}#count{opacity:.8;margin-left:auto;font-size:12px}body.shot #bar,body.shot #info{display:none}input[type=range]{vertical-align:middle;width:90px}</style>
+    <script type="module" crossorigin src="./assets/props-D2k0x9iv.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.module-BX1UE8EF.js">
+    <link rel="modulepreload" crossorigin href="./assets/OrbitControls-Cd-ZZ-me.js">
+    <link rel="modulepreload" crossorigin href="./assets/lib-CMe8jP5c.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-DclECHGd.js">
+  </head>
+  <body>
+    <div id="bar">
+      <b>擺件相簿</b>
+      <span id="cats"></span>
+      <span class="sep"></span>
+      <span id="lods"></span>
+      <span class="sep"></span>
+      <button id="night">夜晚</button>
+      <button id="pieces">全部撞壞</button>
+      <button id="prev">‹ 上一頁</button>
+      <button id="next">下一頁 ›</button>
+      <label>ER 風格 <input id="style" type="range" min="0" max="1" step="0.05" value="0.6" /></label>
+      <span id="count"></span>
+    </div>
+    <div id="info">載入中…</div>
+  </body>
+</html>

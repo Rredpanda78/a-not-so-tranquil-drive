@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>世界檢視（自由飛行）— A not so tranquil drive</title>
+    <style>html,body{background:#000;height:100%;margin:0;font-family:Microsoft JhengHei,Noto Sans TC,sans-serif;overflow:hidden}canvas{display:block}#hud{color:#fff;text-shadow:0 1px 2px #000;pointer-events:none;white-space:pre;z-index:10;font-size:12px;line-height:1.5;position:absolute;top:10px;left:10px}#help{color:#fff;text-shadow:0 1px 2px #000;pointer-events:none;text-align:right;z-index:10;font-size:12px;line-height:1.6;position:absolute;top:10px;right:10px}#toast{color:#fff;text-shadow:0 2px 6px #000;opacity:0;z-index:20;pointer-events:none;font-size:22px;font-weight:700;transition:opacity .6s;position:absolute;top:22%;left:50%;transform:translate(-50%)}#mapLayer{z-index:40;display:none;position:absolute;inset:0}#credit{color:#fff;text-shadow:0 1px 2px #000;pointer-events:none;opacity:.85;z-index:10;font-size:11px;line-height:1.5;position:absolute;bottom:8px;left:10px}#loading{color:#fff;justify-content:center;align-items:center;font-size:20px;display:flex;position:absolute;inset:0}</style>
+    <script type="module" crossorigin src="./assets/world-xHmtd_7j.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.module-BX1UE8EF.js">
+    <link rel="modulepreload" crossorigin href="./assets/fog-B1-1om0N.js">
+    <link rel="modulepreload" crossorigin href="./assets/env-BhQeEhO-.js">
+    <link rel="modulepreload" crossorigin href="./assets/lib-CMe8jP5c.js">
+    <link rel="modulepreload" crossorigin href="./assets/flora-Dq1BbObj.js">
+    <link rel="modulepreload" crossorigin href="./assets/world-DL1kc-KI.js">
+  </head>
+  <body>
+    <div id="loading">世界生成中…</div>
+    <div id="hud"></div>
+    <div id="help">點畫面：滑鼠看（ESC 放開）　WASD：飛　Space／C：上下　Shift：快<br />[ ]：時間 ±1 小時　, .：±15 分　T：時間停／走<br />1 晴　2 多雲　3 雨　4 霧　0 自動天氣<br />M：地圖　H：資訊　Z：換景點　R：回出生點</div>
+    <div id="credit">Map data © OpenStreetMap contributors (ODbL)<br />Terrain: Mapzen/AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1)</div>
+    <div id="toast"></div>
+    <div id="mapLayer"></div>
+  </body>
+</html>

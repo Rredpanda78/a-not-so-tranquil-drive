@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>植物相簿（手繪筆觸）— A not so tranquil drive</title>
+    <style>html,body{color:#26303a;background:#cfdde8;height:100%;margin:0;font-family:Microsoft JhengHei,Noto Sans TC,system-ui,sans-serif;overflow:hidden}canvas{display:block}#bar{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);z-index:10;background:#ffffffd1;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 10px;font-size:13px;display:flex;position:absolute;top:0;left:0;right:0}#bar b{margin-right:4px}#bar .sep{background:#b8c4cc;width:1px;height:20px;margin:0 4px}button{font:inherit;color:#26303a;cursor:pointer;background:#fff;border:1px solid #9fb0bc;border-radius:6px;padding:4px 10px}button.on{color:#fff;background:#2f5d7a;border-color:#2f5d7a}#count{opacity:.8;margin-left:auto;font-size:12px}#credit{color:#fff;text-shadow:0 1px 2px #000;opacity:.9;pointer-events:none;z-index:10;font-size:11px;line-height:1.5;position:absolute;bottom:8px;left:10px}.lab{text-align:center;white-space:nowrap;pointer-events:none;z-index:5;color:#26303a;background:#ffffffd1;border-radius:5px;padding:2px 6px;font-size:11px;line-height:1.3;position:absolute;transform:translate(-50%)}body.shot #bar{display:none}input[type=range]{vertical-align:middle;width:110px}</style>
+    <script type="module" crossorigin src="./assets/flora-DlhFLxQA.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.module-BX1UE8EF.js">
+    <link rel="modulepreload" crossorigin href="./assets/OrbitControls-Cd-ZZ-me.js">
+    <link rel="modulepreload" crossorigin href="./assets/fog-B1-1om0N.js">
+    <link rel="modulepreload" crossorigin href="./assets/env-BhQeEhO-.js">
+    <link rel="modulepreload" crossorigin href="./assets/flora-Dq1BbObj.js">
+  </head>
+  <body>
+    <div id="bar">
+      <b>植物相簿</b>
+      <span id="sets"></span>
+      <span class="sep"></span>
+      <button id="sheet">全部</button>
+      <button id="far">遠看</button>
+      <button id="vars">變化款</button>
+      <span class="sep"></span>
+      <label>時間 <input id="hour" type="range" min="0" max="24" step="0.25" value="13.5" /> <span id="hourv"></span></label>
+      <label>風 <input id="wind" type="range" min="0" max="3" step="0.1" value="1" /> <span id="windv"></span></label>
+      <span class="sep"></span>
+      <button id="wx-clear">晴</button>
+      <button id="wx-cloudy">陰</button>
+      <button id="wx-rain">雨</button>
+      <button id="wx-fog">霧</button>
+      <span id="count"></span>
+    </div>
+    <div id="credit">Hand-painted vegetation technique and the four source models © 2026 00GameDevs (@00vchannel), MIT — 00gamedevs.com</div>
+  </body>
+</html>

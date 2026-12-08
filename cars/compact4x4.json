@@ -1,0 +1,236 @@
+{
+ "id": "compact4x4",
+ "kind": "compact off-roader",
+ "source": {
+  "file": "suv_Clone1.glb",
+  "facesOriginal": 968776,
+  "bodyFacesAfterCut": 679372,
+  "scale": 3.6,
+  "fwdAxisInSource": "-Y (Blender import frame)"
+ },
+ "axes": "glTF: +Y up, +Z = car front, +X = car left (right-handed, metres). Origin = (track centre, ground, wheelbase centre). Wheel nodes wheel_FL(+X,+Z) wheel_FR(-X,+Z) wheel_RL(+X,-Z) wheel_RR(-X,-Z) sit at the axle centre, unrotated: spin about local X, steer about local Y. LOD meshes are children: body/body_LOD0..2 and wheel_XX/wheel_XX_LOD0..2 (all exported visible; show one LOD per group).",
+ "length": 3.6,
+ "width": 1.9277,
+ "height": 1.7273,
+ "bodyWidthNoMirrors": 1.6427,
+ "bounds": {
+  "min": [
+   -0.9716,
+   -0.0002,
+   -1.8576
+  ],
+  "max": [
+   0.9561,
+   1.7271,
+   1.7424
+  ]
+ },
+ "wheelbase": 2.2326,
+ "trackFront": 1.3853,
+ "trackRear": 1.385,
+ "frontAxleZ": 1.1163,
+ "rearAxleZ": -1.1163,
+ "wheels": {
+  "FL": {
+   "node": "wheel_FL",
+   "position": [
+    0.6927,
+    0.3536,
+    1.1163
+   ],
+   "radius": 0.3536,
+   "radiusFit": 0.3502,
+   "width": 0.2271,
+   "treadWidth": 0.22,
+   "facesFullRes": 70946,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 70946,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 70946
+   }
+  },
+  "FR": {
+   "node": "wheel_FR",
+   "position": [
+    -0.6926,
+    0.3535,
+    1.1163
+   ],
+   "radius": 0.3537,
+   "radiusFit": 0.3503,
+   "width": 0.2277,
+   "treadWidth": 0.22,
+   "facesFullRes": 72358,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 72358,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 72358
+   }
+  },
+  "RL": {
+   "node": "wheel_RL",
+   "position": [
+    0.6925,
+    0.3536,
+    -1.1164
+   ],
+   "radius": 0.3534,
+   "radiusFit": 0.3501,
+   "width": 0.2276,
+   "treadWidth": 0.22,
+   "facesFullRes": 73196,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 73196,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 73196
+   }
+  },
+  "RR": {
+   "node": "wheel_RR",
+   "position": [
+    -0.6925,
+    0.3536,
+    -1.1163
+   ],
+   "radius": 0.3535,
+   "radiusFit": 0.35,
+   "width": 0.2276,
+   "treadWidth": 0.22,
+   "facesFullRes": 72904,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 72904,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 72904
+   }
+  }
+ },
+ "massKg": 1100,
+ "chassisBox": {
+  "center": [
+   -0.0002,
+   1.0221,
+   -0.0678
+  ],
+  "halfExtents": [
+   0.8213,
+   0.701,
+   1.7866
+  ],
+  "note": "placeholder box: body x/z 0.5-99.5 percentile (mirrors trimmed), bottom = underside between the axles, top = roof (incl. racks)"
+ },
+ "centerOfMass": {
+  "position": [
+   0.0,
+   0.6716,
+   -0.0678
+  ],
+  "note": "suggested start value: on the centreline, 25% of the chassis box height above its bottom (kept low for stability), box centre fore/aft"
+ },
+ "faces": {
+  "body_LOD0": 39999,
+  "body_LOD1": 12000,
+  "body_LOD2": 2498,
+  "wheel_FL_LOD0": 1499,
+  "wheel_FL_LOD1": 400,
+  "wheel_FL_LOD2": 116,
+  "wheel_FR_LOD0": 1499,
+  "wheel_FR_LOD1": 399,
+  "wheel_FR_LOD2": 116,
+  "wheel_RL_LOD0": 1499,
+  "wheel_RL_LOD1": 399,
+  "wheel_RL_LOD2": 116,
+  "wheel_RR_LOD0": 1498,
+  "wheel_RR_LOD1": 400,
+  "wheel_RR_LOD2": 116
+ },
+ "facesTotalPerLod": {
+  "LOD0": 45994,
+  "LOD1": 13598,
+  "LOD2": 2962
+ },
+ "textures": [
+  {
+   "name": "suv_3d_model_Clone1_basecolor.jpg",
+   "source": [
+    4096,
+    4096
+   ],
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "suv_3d_model_Clone1_normal.jpg",
+   "source": [
+    4096,
+    4096
+   ],
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "suv_3d_model_Clone1_rm.jpg",
+   "source": [
+    4096,
+    4096
+   ],
+   "size": [
+    2048,
+    2048
+   ]
+  }
+ ],
+ "levelling": {
+  "pitchDeg": -0.006,
+  "rollDeg": 0.005,
+  "yawDeg": 0.001,
+  "corrected": false
+ },
+ "warnings": [],
+ "strayVerticesDeleted": 0,
+ "wheelDebrisRemoved": {
+  "FL": [
+   0,
+   0
+  ],
+  "FR": [
+   0,
+   0
+  ],
+  "RL": [
+   0,
+   0
+  ],
+  "RR": [
+   0,
+   0
+  ]
+ },
+ "license": "Tripo community model (Tripo community gallery, downloaded by the owner 2026-12-07). PRIVATE DEMO ONLY, NOT cleared for public release.",
+ "glbBytes": 3752892,
+ "renderPanels": [
+  "compact4x4_1_lod0.png",
+  "compact4x4_2_wheels_split.png",
+  "compact4x4_3_lod1.png",
+  "compact4x4_4_lod2.png",
+  "compact4x4_5_side_circles.png",
+  "compact4x4_6_rear_right_low.png",
+  "compact4x4_7_body_only_FL_arch.png",
+  "compact4x4_8_wheel_FL_inner.png"
+ ]
+}

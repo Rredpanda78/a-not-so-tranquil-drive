@@ -1,0 +1,214 @@
+{
+ "id": "coupe",
+ "kind": "sports coupe with rear wing",
+ "source": {
+  "file": "sports-car.glb",
+  "facesOriginal": 1969377,
+  "bodyFacesAfterCut": 1465345,
+  "scale": 4.4,
+  "fwdAxisInSource": "+Y (Blender import frame)"
+ },
+ "axes": "glTF: +Y up, +Z = car front, +X = car left (right-handed, metres). Origin = (track centre, ground, wheelbase centre). Wheel nodes wheel_FL(+X,+Z) wheel_FR(-X,+Z) wheel_RL(+X,-Z) wheel_RR(-X,-Z) sit at the axle centre, unrotated: spin about local X, steer about local Y. LOD meshes are children: body/body_LOD0..2 and wheel_XX/wheel_XX_LOD0..2 (all exported visible; show one LOD per group).",
+ "length": 4.4,
+ "width": 2.1336,
+ "height": 1.4841,
+ "bodyWidthNoMirrors": 2.0435,
+ "bounds": {
+  "min": [
+   -1.0668,
+   -0.0002,
+   -2.183
+  ],
+  "max": [
+   1.0669,
+   1.484,
+   2.217
+  ]
+ },
+ "wheelbase": 2.5274,
+ "trackFront": 1.7488,
+ "trackRear": 1.7487,
+ "frontAxleZ": 1.2637,
+ "rearAxleZ": -1.2637,
+ "wheels": {
+  "FL": {
+   "node": "wheel_FL",
+   "position": [
+    0.8744,
+    0.3844,
+    1.2636
+   ],
+   "radius": 0.3846,
+   "radiusFit": 0.3808,
+   "width": 0.3313,
+   "treadWidth": 0.33,
+   "facesFullRes": 125519,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 125519,
+    "wholeShells": 0,
+    "wholeShellFaces": 0,
+    "taken": 125519
+   }
+  },
+  "FR": {
+   "node": "wheel_FR",
+   "position": [
+    -0.8744,
+    0.3852,
+    1.2637
+   ],
+   "radius": 0.3851,
+   "radiusFit": 0.3814,
+   "width": 0.331,
+   "treadWidth": 0.33,
+   "facesFullRes": 129802,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 129802,
+    "wholeShells": 2,
+    "wholeShellFaces": 2,
+    "taken": 129802
+   }
+  },
+  "RL": {
+   "node": "wheel_RL",
+   "position": [
+    0.8743,
+    0.3854,
+    -1.2631
+   ],
+   "radius": 0.3855,
+   "radiusFit": 0.3818,
+   "width": 0.3338,
+   "treadWidth": 0.33,
+   "facesFullRes": 124038,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 124038,
+    "wholeShells": 1,
+    "wholeShellFaces": 2,
+    "taken": 124038
+   }
+  },
+  "RR": {
+   "node": "wheel_RR",
+   "position": [
+    -0.8744,
+    0.3845,
+    -1.2643
+   ],
+   "radius": 0.3844,
+   "radiusFit": 0.3805,
+   "width": 0.3326,
+   "treadWidth": 0.33,
+   "facesFullRes": 124673,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 124673,
+    "wholeShells": 2,
+    "wholeShellFaces": 2,
+    "taken": 124673
+   }
+  }
+ },
+ "massKg": 1500,
+ "chassisBox": {
+  "center": [
+   0.0007,
+   0.8135,
+   0.0124
+  ],
+  "halfExtents": [
+   1.0218,
+   0.6545,
+   2.177
+  ],
+  "note": "placeholder box: body x/z 0.5-99.5 percentile (mirrors trimmed), bottom = underside between the axles, top = roof (incl. racks)"
+ },
+ "centerOfMass": {
+  "position": [
+   0.0,
+   0.4863,
+   0.0124
+  ],
+  "note": "suggested start value: on the centreline, 25% of the chassis box height above its bottom (kept low for stability), box centre fore/aft"
+ },
+ "faces": {
+  "body_LOD0": 39987,
+  "body_LOD1": 11993,
+  "body_LOD2": 2494,
+  "wheel_FL_LOD0": 1500,
+  "wheel_FL_LOD1": 400,
+  "wheel_FL_LOD2": 116,
+  "wheel_FR_LOD0": 1499,
+  "wheel_FR_LOD1": 400,
+  "wheel_FR_LOD2": 116,
+  "wheel_RL_LOD0": 1499,
+  "wheel_RL_LOD1": 399,
+  "wheel_RL_LOD2": 116,
+  "wheel_RR_LOD0": 1500,
+  "wheel_RR_LOD1": 400,
+  "wheel_RR_LOD2": 116
+ },
+ "facesTotalPerLod": {
+  "LOD0": 45985,
+  "LOD1": 13592,
+  "LOD2": 2958
+ },
+ "textures": [
+  {
+   "name": "sports_car_3d_model_basecolor.jpg",
+   "source": [
+    4096,
+    4096
+   ],
+   "size": [
+    2048,
+    2048
+   ]
+  }
+ ],
+ "levelling": {
+  "pitchDeg": -0.001,
+  "rollDeg": -0.008,
+  "yawDeg": 0.001,
+  "corrected": false
+ },
+ "warnings": [],
+ "strayVerticesDeleted": 0,
+ "wheelDebrisRemoved": {
+  "FL": [
+   0,
+   0
+  ],
+  "FR": [
+   3,
+   3
+  ],
+  "RL": [
+   2,
+   1
+  ],
+  "RR": [
+   62,
+   3
+  ]
+ },
+ "license": "Tripo community model (Tripo community gallery, downloaded by the owner 2026-12-07). PRIVATE DEMO ONLY, NOT cleared for public release.",
+ "glbBytes": 3574096,
+ "renderPanels": [
+  "coupe_1_lod0.png",
+  "coupe_2_wheels_split.png",
+  "coupe_3_lod1.png",
+  "coupe_4_lod2.png",
+  "coupe_5_side_circles.png",
+  "coupe_6_rear_right_low.png",
+  "coupe_7_body_only_FL_arch.png",
+  "coupe_8_wheel_FL_inner.png"
+ ]
+}
