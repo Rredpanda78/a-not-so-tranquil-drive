@@ -1,0 +1,42 @@
+A not so tranquil drive - sound credits
+=======================================
+(Radio music is listed separately in ../music/CREDITS.md.)
+
+The recorded sounds in this folder are copied from Explosive Racing's public/sfx/ (same files, same processing;
+see that folder's CREDITS.txt). Horn, turn-signal ticks, wipers, wind, road noise and rain are synthesised in code
+(drive/src/app/audio.ts).
+
+muted.io - "Performance Cars" free sample pack (CC0)
+https://muted.io/performance-cars
+Cut with Explosive Racing's scripts/engine-loops.mjs: pitch-flattened along the tracked engine harmonics, level-flattened,
+cross-faded into loops, mixed to mono, re-encoded to MP3 (the numbers are the pack's file numbers).
+
+  ev-oopi-1..4.mp3    <- 039 (idle), 040 (rev-up)
+  ev-oodi-1..5.mp3    <- 022 (steady hold, rev-up sweep, decel)
+  ev-oozi-1..3.mp3    <- 034 (steady hold, rev-up sweep)
+  ev-ooli-1..4.mp3    <- 011 (rev-up and decel)
+  ev-oobi-1..3.mp3    <- 017 (rev-up)
+  ev-custom-1..4.mp3  <- 010 (rev-up)
+
+OpenGameArt - "Car Engine Start 01" (CC0 1.0)
+https://opengameart.org/content/car-engine-start-01
+
+  eng-start.mp3       <- generic_car_startengine.wav
+
+Sound effects: www.casper.tw/sound-effects
+The free sound-effects library at https://www.casper.tw/sound-effects (commercial / in-game use permitted, attribution not
+required). Trimmed, faded, mixed to mono, loudness-matched and re-encoded. Not offered here as a sound pack and may not be
+resold as one or used for AI training.
+
+  crash.mp3           <- car-crash-fender-bender
+
+
+CC BY 3.0 (attribution required; shown in the game's Esc menu > 製作名單)
+=========================================================================
+"Car Tire Squeal Skid Loop" - recorded by Tom Haigh (audible-edge), loop edit by qubodup
+https://opengameart.org/content/car-tire-squeal-skid-loop
+License: Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/
+Changes: trimmed, the last 0.2 s cross-faded back into the start, mixed to mono, loudness-matched,
+re-encoded to MP3.
+
+  tire-squeal.mp3     <- tires_squal_loop.wav

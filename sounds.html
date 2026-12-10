@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>引擎聲試聽 — A not so tranquil drive</title>
+    <style>:root{--bg:#f5efe3;--card:#fffaf0;--ink:#3b352c;--mute:#8a8172;--line:#e8dec9;--gold:#f2dca6;--gold-d:#b8862a;--sage:#cfe6d6;--sage-d:#4f8468;--coral:#f6c9bc;--coral-d:#b9523c;--sky:#a9d4f5;--sky-d:#3f7fb5}*{box-sizing:border-box}html,body{background:var(--bg);min-height:100%;color:var(--ink);margin:0;font-family:Noto Sans TC,Microsoft JhengHei,PingFang TC,system-ui,sans-serif;font-size:14px;line-height:1.55}body{max-width:1480px;margin:0 auto;padding:18px 22px 40px}h1{letter-spacing:.04em;margin:0;font-size:24px}h2{align-items:center;gap:8px;margin:0 0 10px;font-size:16px;display:flex}h2 i{background:var(--gold);border-radius:50%;place-items:center;width:24px;height:24px;font-size:14px;font-style:normal;font-weight:700;display:inline-grid}h2 small{color:var(--mute);margin-left:4px;font-size:12.5px;font-weight:400}.top{flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;display:flex}.title{align-items:baseline;gap:12px;display:flex}.title span{color:var(--mute);font-size:13px}.master{background:var(--card);border:1px solid var(--line);border-radius:14px;align-items:center;gap:12px;padding:8px 14px;display:flex}.master label{align-items:center;gap:8px;display:flex}.master b{font-variant-numeric:tabular-nums;min-width:42px}.how{background:#fbf3dc;border:1px solid #efdfb0;border-radius:14px;margin:10px 0 16px;padding:10px 16px;font-size:14.5px}.how b{background:var(--gold);border-radius:6px;padding:0 6px}main{grid-template-columns:minmax(380px,470px) 1fr;align-items:start;gap:16px;display:grid}.col{flex-direction:column;gap:14px;min-width:0;display:flex}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 2px 10px #78643c0f}.note{color:var(--mute);font-size:13px}.note b{color:var(--ink)}.warn{color:var(--coral-d);font-weight:600}input[type=range]{appearance:none;cursor:pointer;background:0 0;height:20px}input[type=range]::-webkit-slider-runnable-track{background:#e4d9c1;border-radius:3px;height:6px}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;background:var(--gold-d);border:2px solid #fff;border-radius:50%;width:18px;height:18px;margin-top:-6px;box-shadow:0 1px 4px #5a461e59}input[type=range]::-moz-range-track{background:#e4d9c1;border-radius:3px;height:6px}input[type=range]::-moz-range-thumb{background:var(--gold-d);border:2px solid #fff;border-radius:50%;width:14px;height:14px;box-shadow:0 1px 4px #5a461e59}#vol{width:150px}button{font:inherit;color:inherit;cursor:pointer}.btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px}.btn:hover{border-color:var(--gold-d)}.btn.play{background:var(--sage);border-color:#a9cdb6}.btn.on{background:var(--gold);border-color:var(--gold-d);font-weight:700}.btn.stop{background:var(--coral);border-color:#e3a393}.btn.held{background:var(--sky);border-color:var(--sky-d)}.row{flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;display:flex}.chips{flex-wrap:wrap;gap:8px;display:flex}.chip{text-align:left;border:1px solid var(--line);background:#fff;border-radius:12px;flex-direction:column;min-width:128px;padding:7px 12px;display:flex;position:relative}.chip b{font-size:15px}.chip span{color:var(--mute);font-size:12px}.chip em{color:var(--mute);font-variant-numeric:tabular-nums;font-size:11.5px;font-style:normal}.chip.sel{background:var(--gold);border-color:var(--gold-d)}.chip.sel span,.chip.sel em{color:#6b5a33}.chip.chg:after{content:"已改";color:var(--coral-d);font-size:11px;font-weight:700;position:absolute;top:6px;right:8px}#carInfo{margin-top:10px}.track{height:62px;margin:12px 9px 2px;position:relative}.track .rail{background:#efe6d2;border-radius:7px;height:14px;position:absolute;top:14px;left:0;right:0}.track .band{background:var(--gold);border:1px solid var(--gold-d);border-radius:7px;height:14px;position:absolute;top:14px}.track .tick{background:var(--sage-d);width:2px;height:26px;position:absolute;top:8px;transform:translate(-1px)}.track .tick.off{background:var(--coral-d)}.track .tick span{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums;font-size:11px;position:absolute;top:28px;left:50%;transform:translate(-50%)}.track .ptr{border-left:7px solid #0000;border-right:7px solid #0000;border-top:12px solid var(--sky-d);width:0;height:0;display:none;position:absolute;top:2px;transform:translate(-7px)}.track .ptr.on{display:block}.sl{margin-top:8px;display:block}.sl .lab{justify-content:space-between;align-items:baseline;gap:8px;display:flex}.sl .lab code{color:var(--mute);font-size:12px}.sl .lab b{font-variant-numeric:tabular-nums;font-size:17px}.sl input{width:100%;margin:2px 0}.result,pre{color:#f6e6bd;-webkit-user-select:all;user-select:all;white-space:pre-wrap;word-break:break-all;background:#2f2a24;border-radius:10px;margin:0;padding:9px 12px;font-family:Consolas,Cascadia Mono,monospace;font-size:13.5px}.result{display:block}pre{white-space:pre;word-break:normal;font-size:12.5px;line-height:1.7;overflow-x:auto}pre mark{color:#f6b3a0;background:0 0}.live{z-index:5;background:#fdf6e6;position:sticky;top:8px}.livegrid{grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:8px;display:grid}.stat{border:1px solid var(--line);background:#fff;border-radius:12px;min-width:0;padding:6px 10px}.stat span{color:var(--mute);white-space:nowrap;font-size:12px;display:block}.stat b{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:21px}.stat b small{color:var(--mute);margin-left:3px;font-size:12px;font-weight:400}.gauge{background:linear-gradient(90deg, #efe6d2 0 88.6%, var(--coral) 88.6% 95.2%, #e9a08c 95.2%);border-radius:6px;height:12px;margin:2px 0 8px;position:relative;overflow:hidden}.gauge i{background:var(--sky-d);opacity:.85;border-radius:6px;width:0;position:absolute;top:0;bottom:0;left:0}.hold{grid-template-columns:auto 1fr auto;align-items:center;gap:4px 10px;margin-top:6px;display:grid}.hold input{width:100%}.hold b{text-align:right;font-variant-numeric:tabular-nums;min-width:74px}#now{min-height:21px;font-size:13px}#now b{color:var(--sky-d)}.opts{flex-wrap:wrap;gap:18px;margin-bottom:10px;font-size:13.5px;display:flex}.opts label{align-items:center;gap:5px;display:flex}.sets{grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px;display:grid}.set{border:1px solid var(--line);background:#fff;border-radius:14px;padding:10px 12px}.set.try{border-color:var(--gold-d);box-shadow:0 0 0 3px #f2dca6b3}.set h3{flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 2px;font-size:16px;display:flex}.set h3 code{background:#f3ead6;border-radius:6px;padding:0 7px;font-family:Consolas,monospace;font-size:15px}.tag{border-radius:8px;padding:1px 8px;font-size:11.5px;font-weight:600;display:none}.tag.own{background:var(--sage);color:#2f5a44}.tag.trying{background:var(--gold);color:#6b5a33}.set.own .tag.own,.set.try .tag.trying{display:inline-block}.set .btns{flex-wrap:wrap;gap:6px;margin:8px 0;display:flex}.loop{color:var(--mute);font-variant-numeric:tabular-nums;grid-template-columns:96px 104px 1fr 44px;align-items:center;gap:8px;padding:1px 0;font-size:12px;display:grid}.loop code{color:var(--ink);font-family:Consolas,monospace}.loop .bar{background:#efe6d2;border-radius:4px;height:8px;overflow:hidden}.loop .bar i{background:var(--sage-d);border-radius:4px;width:0;height:100%;display:block}.loop.off .bar i{background:var(--coral-d)}.loop.snd code{color:var(--sage-d);font-weight:700}.loop.snd.off code{color:var(--coral-d)}.loop em{text-align:right;font-style:normal}@media (max-width:980px){main{grid-template-columns:1fr}.live{position:static}}</style>
+    <script type="module" crossorigin src="./assets/sounds-DPzjFWLG.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="./assets/audio-BVMX3miI.js">
+  </head>
+  <body>
+    <header class="top">
+      <div class="title">
+        <h1>引擎聲試聽</h1>
+        <span>A not so tranquil drive ・ 挑每台車的引擎聲用</span>
+      </div>
+      <div class="master">
+        <label>總音量 <input id="vol" type="range" min="0" max="1" step="0.01" value="0.8" /><b id="volVal">80%</b></label>
+        <button id="stopAll" class="btn stop">■ 停止</button>
+      </div>
+    </header>
+    <p class="how">
+      怎麼用：<b>1</b> 選一台車　→　<b>2</b> 在任何一組引擎聲按「加速行駛」（也可以按「怠速」「拉轉」），換別組比較　→　<b>3</b> 覺得太尖或太悶，拖「調音高」的兩個滑桿（邊播邊拖）　→　<b>4</b>
+      把「結果」那一行告訴我們（或直接說「哪台車用幾號」）。畫面上的數字和橫條會跟著聲音動。
+    </p>
+    <main>
+      <div class="col">
+        <section class="card">
+          <h2><i>1</i>選一台車</h2>
+          <div id="cars" class="chips"></div>
+          <div id="carInfo" class="note"></div>
+        </section>
+        <section class="card">
+          <h2><i>3</i>調音高<small id="mapHead"></small></h2>
+          <div class="note">車子從怠速到紅線，對應到錄音的哪一段轉速（數字越大 = 聲音越高）。綠線 = 這一組錄音的每一段；金色 = 這台車會用到的範圍。</div>
+          <div id="track" class="track"></div>
+          <label class="sl">
+            <span class="lab"><span>怠速時的錄音轉速 <code>soundIdle</code></span><b id="idleVal"></b></span>
+            <input id="idle" type="range" step="10" />
+            <span id="idleHint" class="note"></span>
+          </label>
+          <label class="sl">
+            <span class="lab"><span>紅線時的錄音轉速 <code>soundRedline</code></span><b id="redVal"></b></span>
+            <input id="red" type="range" step="10" />
+            <span id="redHint" class="note"></span>
+          </label>
+          <div class="row">
+            <button id="reset" class="btn">恢復這台車的設定</button>
+            <button id="suggest" class="btn">用這一組的建議值</button>
+          </div>
+        </section>
+        <section class="card">
+          <h2><i>4</i>結果<small>把這一行告訴我們</small></h2>
+          <code id="line" class="result"></code>
+          <div class="row"><button id="copy" class="btn">複製</button><span id="changed" class="note"></span></div>
+        </section>
+      </div>
+      <div class="col">
+        <section class="card live">
+          <h2>現在的聲音<small id="status"></small></h2>
+          <div class="livegrid">
+            <div class="stat"><span>車子轉速</span><b id="sRpm">—</b></div>
+            <div class="stat"><span>錄音轉速</span><b id="sSnd">—</b></div>
+            <div class="stat"><span>檔位</span><b id="sGear">—</b></div>
+            <div class="stat"><span>時速</span><b id="sKmh">—</b></div>
+            <div class="stat"><span>油門</span><b id="sThr">—</b></div>
+          </div>
+          <div class="gauge"><i id="gauge"></i></div>
+          <div id="now" class="note"></div>
+          <div class="hold">
+            <span>固定在這個轉速</span><input id="holdRpm" type="range" step="50" /><b id="holdRpmVal"></b>
+            <span>油門</span><input id="holdThr" type="range" min="0" max="1" step="0.05" value="0.6" /><b id="holdThrVal"></b>
+          </div>
+        </section>
+        <section class="card">
+          <h2><i>2</i>聽每一組引擎聲<small>按下去就是「現在選的車 ＋ 這一組」</small></h2>
+          <div class="opts">
+            <label><input id="loop" type="checkbox" /> 重複播放（拉轉、加速行駛播完再來一次）</label>
+            <label><input id="wind" type="checkbox" /> 加速行駛時加上風聲、路噪</label>
+          </div>
+          <div id="sets" class="sets"></div>
+        </section>
+        <section class="card">
+          <h2>所有車的設定<small>有改過的會標出來</small></h2>
+          <pre id="summary"></pre>
+          <div class="row">
+            <button id="copyAll" class="btn">全部複製</button>
+            <button id="resetAll" class="btn">全部恢復成現在遊戲裡的設定</button>
+          </div>
+        </section>
+        <section class="card">
+          <h2>其他音效</h2>
+          <div id="misc" class="chips"></div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
