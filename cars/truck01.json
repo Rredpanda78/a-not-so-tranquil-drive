@@ -1,0 +1,222 @@
+{
+ "id": "truck01",
+ "kind": "cab-over 4x4 flatbed work truck (haul mode only)",
+ "paintDefault": "#db8423",
+ "source": {
+  "file": "Models/GLB format/delivery-flat.glb",
+  "archive": "kenney_car-kit.zip (Car Kit 3.1, 2026-04-02)",
+  "url": "https://kenney.nl/assets/car-kit",
+  "author": "Kenney (www.kenney.nl)",
+  "license": "CC0 1.0 (Creative Commons Zero)",
+  "scale": [
+   1.62,
+   2.0,
+   2.0
+  ],
+  "changes": "flat colours (our palette) instead of the colormap texture, scaled to truck size (x 1.62, length/height 2.0), model wheels removed (the game fits its own), origin at the axle centre on the ground"
+ },
+ "axes": "glTF: +Y up, +Z = front, +X = left (metres). Origin = (track centre, ground, wheelbase centre). Node body/body_LOD0; no wheel nodes (wheels come from the axle fields).",
+ "license": "CC0 1.0 - Kenney Car Kit (www.kenney.nl); credit not required, given anyway",
+ "length": 6.5,
+ "width": 2.43,
+ "height": 2.7,
+ "bodyWidthNoMirrors": 2.43,
+ "roofHeight": 2.7,
+ "bounds": {
+  "min": [
+   -1.215,
+   0.3,
+   -3.7
+  ],
+  "max": [
+   1.215,
+   2.7,
+   2.8
+  ]
+ },
+ "wheelbase": 3.24,
+ "trackFront": 1.458,
+ "trackRear": 1.701,
+ "frontAxleZ": 1.62,
+ "rearAxleZ": -1.62,
+ "wheels": {
+  "FL": {
+   "position": [
+    0.729,
+    0.6,
+    1.62
+   ],
+   "radius": 0.6,
+   "width": 0.486
+  },
+  "FR": {
+   "position": [
+    -0.729,
+    0.6,
+    1.62
+   ],
+   "radius": 0.6,
+   "width": 0.486
+  },
+  "RL": {
+   "position": [
+    0.8505,
+    0.6,
+    -1.62
+   ],
+   "radius": 0.6,
+   "width": 0.486
+  },
+  "RR": {
+   "position": [
+    -0.8505,
+    0.6,
+    -1.62
+   ],
+   "radius": 0.6,
+   "width": 0.486
+  }
+ },
+ "massKg": 7200,
+ "chassisBox": {
+  "center": [
+   0,
+   1.55,
+   -0.45
+  ],
+  "halfExtents": [
+   1.1907,
+   1.15,
+   3.2175
+  ],
+  "note": "bottom = frame underside between the axles, top = cab roof"
+ },
+ "cab": {
+  "front": 2.8,
+  "back": 0.4938,
+  "roof": 2.7,
+  "note": "glTF z range of the cab and its roof height"
+ },
+ "bedMount": {
+  "x": 0,
+  "y": 1.0,
+  "z": -1.5531,
+  "len": 4.0938,
+  "width": 2.106,
+  "fenderTop": 1.38,
+  "note": "flat top of the bed behind the cab: centre (car-local metres), length along z, width along x; fenderTop = highest point of the rear fenders that stick up through the bed"
+ },
+ "underside": 0.4,
+ "lamps": {
+  "head": [
+   [
+    0.7448,
+    1.306,
+    2.564
+   ],
+   [
+    -0.7448,
+    1.306,
+    2.564
+   ]
+  ],
+  "tail": [
+   [
+    0.9315,
+    0.9,
+    -3.6
+   ],
+   [
+    -0.9315,
+    0.9,
+    -3.6
+   ]
+  ]
+ },
+ "materials": [
+  {
+   "name": "body_tint",
+   "baseColorLinear": [
+    0.7106,
+    0.233,
+    0.0174
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0
+  },
+  {
+   "name": "chassis",
+   "baseColorLinear": [
+    0.1193,
+    0.126,
+    0.14
+   ],
+   "roughness": 0.75,
+   "metallic": 0.15
+  },
+  {
+   "name": "trim",
+   "baseColorLinear": [
+    0.01,
+    0.01,
+    0.0116
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0
+  },
+  {
+   "name": "glass",
+   "baseColorLinear": [
+    0.006,
+    0.0085,
+    0.0116
+   ],
+   "roughness": 0.12,
+   "metallic": 0.2
+  },
+  {
+   "name": "headlight_emissive",
+   "baseColorLinear": [
+    0.9114,
+    0.8481,
+    0.6038
+   ],
+   "roughness": 0.25,
+   "metallic": 0.0
+  },
+  {
+   "name": "taillight_emissive",
+   "baseColorLinear": [
+    0.5705,
+    0.0072,
+    0.0049
+   ],
+   "roughness": 0.3,
+   "metallic": 0.0
+  },
+  {
+   "name": "plate",
+   "baseColorLinear": [
+    0.477,
+    0.477,
+    0.448
+   ],
+   "roughness": 0.45,
+   "metallic": 0.4
+  }
+ ],
+ "faces": {
+  "body_LOD0": 848
+ },
+ "materialFaces": {
+  "trim": 172,
+  "chassis": 554,
+  "body_tint": 96,
+  "glass": 16,
+  "plate": 10,
+  "headlight_emissive": 8,
+  "taillight_emissive": 6
+ },
+ "warnings": [],
+ "glbBytes": 36300
+}

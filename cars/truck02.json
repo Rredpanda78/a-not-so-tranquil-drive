@@ -1,0 +1,238 @@
+{
+ "id": "truck02",
+ "kind": "6x6 conventional cargo truck chassis-cab (haul mode)",
+ "paints": [
+  [
+   "橘",
+   "#D9782A"
+  ],
+  [
+   "藍",
+   "#2E5C8A"
+  ],
+  [
+   "紅",
+   "#A3312A"
+  ]
+ ],
+ "source": {
+  "title": "M939 Truck",
+  "author": "J-Toastie",
+  "url": "https://poly.pizza/m/y8lBpvMlim",
+  "site": "Poly Pizza",
+  "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)",
+  "changes": "military green replaced by civilian flat paint colours (our palette), canvas canopy and cargo bed removed (the game mounts its own beds), model wheels removed (the game fits its own), origin moved to the ground between the front axle and the rear bogie centre"
+ },
+ "license": "CC BY 3.0 - \"M939 Truck\" by J-Toastie (Poly Pizza), modified",
+ "axes": "glTF: +Y up, +Z = front, +X = left (metres). Origin = (track centre, ground, middle of the front axle and the rear bogie centre). Node body/body_LOD0; no wheel nodes (the game fits its own wheels from the axle fields).",
+ "scale": 1.00003,
+ "length": 7.2386,
+ "width": 2.6682,
+ "height": 3.0523,
+ "bounds": {
+  "min": [
+   -1.3074,
+   0.3542,
+   -4.0499
+  ],
+  "max": [
+   1.3609,
+   3.0523,
+   3.1887
+  ]
+ },
+ "axles": {
+  "frontZ": 2.1516,
+  "rearZ": -2.1516,
+  "tandem": 1.171,
+  "trackF": 2.1064,
+  "trackR": 2.1064,
+  "radius": 0.5423,
+  "width": 0.4886
+ },
+ "wheels": [
+  {
+   "position": [
+    1.0532,
+    0.5423,
+    2.1516
+   ],
+   "radius": 0.5423,
+   "width": 0.4886
+  },
+  {
+   "position": [
+    -1.0532,
+    0.5423,
+    2.1516
+   ],
+   "radius": 0.5423,
+   "width": 0.4886
+  },
+  {
+   "position": [
+    1.0532,
+    0.5423,
+    -1.566
+   ],
+   "radius": 0.5423,
+   "width": 0.4886
+  },
+  {
+   "position": [
+    -1.0532,
+    0.5423,
+    -1.566
+   ],
+   "radius": 0.5423,
+   "width": 0.4886
+  },
+  {
+   "position": [
+    1.0532,
+    0.5423,
+    -2.7371
+   ],
+   "radius": 0.5423,
+   "width": 0.4886
+  },
+  {
+   "position": [
+    -1.0532,
+    0.5423,
+    -2.7371
+   ],
+   "radius": 0.5423,
+   "width": 0.4886
+  }
+ ],
+ "cabBackZ": -0.25,
+ "frameTop": 0.87,
+ "underside": 0.3647,
+ "lamps": {
+  "head": [
+   [
+    0.8406,
+    1.3906,
+    2.851
+   ],
+   [
+    -0.8412,
+    1.3906,
+    2.851
+   ]
+  ],
+  "tail": [
+   [
+    0.7023,
+    1.0851,
+    -4.0241
+   ],
+   [
+    -0.7023,
+    1.0851,
+    -4.0241
+   ]
+  ]
+ },
+ "glassBox": {
+  "min": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.0,
+   0.0,
+   -0.0
+  ]
+ },
+ "materialFaces": {
+  "chassis": 480,
+  "trim": 319,
+  "body_tint": 3635,
+  "interior": 941,
+  "plate": 32,
+  "seat": 88,
+  "tyre": 284,
+  "headlight_emissive": 20,
+  "taillight_emissive": 20
+ },
+ "faces": {
+  "body_LOD0": 5649
+ },
+ "warnings": [],
+ "probe": {
+  "seat": {
+   "min": [
+    -0.6484,
+    1.0917,
+    0.2735
+   ],
+   "max": [
+    0.6484,
+    2.0571,
+    0.9955
+   ]
+  },
+  "high": [
+   [
+    -1.1838,
+    3.0523,
+    -0.0344
+   ],
+   [
+    -1.0214,
+    3.0514,
+    -0.0344
+   ],
+   [
+    -1.029,
+    3.026,
+    0.0298
+   ],
+   [
+    -1.029,
+    3.026,
+    -0.0985
+   ],
+   [
+    -1.1815,
+    3.026,
+    -0.0982
+   ],
+   [
+    -1.1815,
+    3.026,
+    0.0295
+   ]
+  ],
+  "trimHigh": {
+   "min": [
+    -0.9118,
+    1.0815,
+    1.2738
+   ],
+   "max": [
+    0.9118,
+    1.9098,
+    1.324
+   ]
+  }
+ },
+ "steeringWheel": {
+  "center": [
+   0.4009,
+   1.8722,
+   1.1552
+  ],
+  "axis": [
+   -0.001,
+   0.2898,
+   -0.9571
+  ],
+  "faces": 170,
+  "note": "node steering_wheel, origin at the hub; turn it about axis (towards the driver)"
+ },
+ "glbBytes": 243460
+}

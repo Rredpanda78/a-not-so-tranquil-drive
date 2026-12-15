@@ -1,0 +1,219 @@
+{
+ "id": "jeep01",
+ "kind": "light 4x4 utility, open top with a roll bar (haul mode)",
+ "paints": [
+  [
+   "墨綠",
+   "#34522A"
+  ],
+  [
+   "沙色",
+   "#C4AC7C"
+  ],
+  [
+   "天藍",
+   "#5F8FB4"
+  ]
+ ],
+ "source": {
+  "title": "Jeep",
+  "author": "Zsky",
+  "url": "https://poly.pizza/m/AcSdGGrgYP",
+  "site": "Poly Pizza",
+  "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)",
+  "changes": "mirrored to left-hand drive, scaled to 3.8 m, flat colours from our palette (dark green default plus two civilian paints, muted seats), model road wheels removed (the game fits its own; the spare stays), steering wheel split off so it turns, origin moved to the ground at the middle of the wheelbase"
+ },
+ "license": "CC BY 3.0 - \"Jeep\" by Zsky (Poly Pizza), modified",
+ "axes": "glTF: +Y up, +Z = front, +X = left (metres). Origin = (track centre, ground, middle of the front axle and the rear bogie centre). Node body/body_LOD0; no wheel nodes (the game fits its own wheels from the axle fields).",
+ "scale": 0.83399,
+ "length": 3.8,
+ "width": 1.7009,
+ "height": 1.9431,
+ "bounds": {
+  "min": [
+   -0.8505,
+   0.3331,
+   -2.1772
+  ],
+  "max": [
+   0.8505,
+   1.9431,
+   1.6228
+  ]
+ },
+ "axles": {
+  "frontZ": 1.1104,
+  "rearZ": -1.1104,
+  "tandem": 0.0,
+  "trackF": 1.3357,
+  "trackR": 1.3455,
+  "radius": 0.3856,
+  "width": 0.2723
+ },
+ "wheels": [
+  {
+   "position": [
+    0.6679,
+    0.3856,
+    1.1104
+   ],
+   "radius": 0.3856,
+   "width": 0.2723
+  },
+  {
+   "position": [
+    -0.6679,
+    0.3856,
+    1.1104
+   ],
+   "radius": 0.3856,
+   "width": 0.2723
+  },
+  {
+   "position": [
+    0.6728,
+    0.3856,
+    -1.1104
+   ],
+   "radius": 0.3856,
+   "width": 0.2723
+  },
+  {
+   "position": [
+    -0.6728,
+    0.3856,
+    -1.1104
+   ],
+   "radius": 0.3856,
+   "width": 0.2723
+  }
+ ],
+ "cabBackZ": 0.0153,
+ "frameTop": 0.6,
+ "underside": 0.3889,
+ "lamps": {
+  "head": [
+   [
+    0.4005,
+    1.0083,
+    1.5397
+   ],
+   [
+    -0.4005,
+    1.0083,
+    1.5397
+   ]
+  ],
+  "tail": [
+   [
+    0.758,
+    0.7571,
+    -1.8689
+   ],
+   [
+    -0.7652,
+    0.7571,
+    -1.8689
+   ]
+  ]
+ },
+ "glassBox": {
+  "min": [
+   -0.2154,
+   1.4163,
+   0.2653
+  ],
+  "max": [
+   0.1962,
+   1.5967,
+   0.3662
+  ]
+ },
+ "materialFaces": {
+  "body_tint": 570,
+  "trim": 420,
+  "headlight_emissive": 12,
+  "tyre": 148,
+  "accent": 20,
+  "taillight_emissive": 24,
+  "glass": 4,
+  "seat": 120
+ },
+ "faces": {
+  "body_LOD0": 1238
+ },
+ "warnings": [],
+ "probe": {
+  "seat": {
+   "min": [
+    -0.4357,
+    0.6086,
+    -0.8787
+   ],
+   "max": [
+    0.5293,
+    1.4686,
+    -0.3184
+   ]
+  },
+  "high": [
+   [
+    -0.0096,
+    1.9431,
+    -0.9718
+   ],
+   [
+    -0.0096,
+    1.9288,
+    -1.0068
+   ],
+   [
+    -0.0096,
+    1.9288,
+    -0.9368
+   ],
+   [
+    -0.4189,
+    1.9068,
+    -0.9718
+   ],
+   [
+    0.3997,
+    1.9068,
+    -0.9718
+   ],
+   [
+    -0.4112,
+    1.896,
+    -0.9368
+   ]
+  ],
+  "trimHigh": {
+   "min": [
+    -0.6735,
+    1.1792,
+    0.1342
+   ],
+   "max": [
+    0.6543,
+    1.8338,
+    0.4765
+   ]
+  }
+ },
+ "steeringWheel": {
+  "center": [
+   0.3622,
+   1.154,
+   0.0511
+  ],
+  "axis": [
+   -0.0,
+   0.5779,
+   -0.8161
+  ],
+  "faces": 80,
+  "note": "node steering_wheel, origin at the hub; turn it about axis (towards the driver)"
+ },
+ "glbBytes": 62504
+}
