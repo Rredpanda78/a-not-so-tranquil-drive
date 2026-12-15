@@ -1,0 +1,444 @@
+{
+ "note": "npm run props:drive 寫的，不要手改",
+ "files": [
+  {
+   "id": "aircraft_factory",
+   "file": "aircraft_factory.glb"
+  },
+  {
+   "id": "airliner",
+   "file": "airliner.glb"
+  },
+  {
+   "id": "alder",
+   "file": "alder.glb"
+  },
+  {
+   "id": "alpine_fir",
+   "file": "alpine_fir.glb"
+  },
+  {
+   "id": "alpine_larch",
+   "file": "alpine_larch.glb"
+  },
+  {
+   "id": "apartment_5over1",
+   "file": "apartment_5over1.glb"
+  },
+  {
+   "id": "barn",
+   "file": "barn.glb"
+  },
+  {
+   "id": "big_box_store",
+   "file": "big_box_store.glb"
+  },
+  {
+   "id": "bigleaf_maple",
+   "file": "bigleaf_maple.glb"
+  },
+  {
+   "id": "boulder_mossy",
+   "file": "boulder_mossy.glb"
+  },
+  {
+   "id": "brewery_shed",
+   "file": "brewery_shed.glb"
+  },
+  {
+   "id": "bus_city",
+   "file": "bus_city.glb"
+  },
+  {
+   "id": "cabin",
+   "file": "cabin.glb"
+  },
+  {
+   "id": "cafe_corner",
+   "file": "cafe_corner.glb",
+   "made": "sculta"
+  },
+  {
+   "id": "capitol_dome",
+   "file": "capitol_dome.glb"
+  },
+  {
+   "id": "car_hatch",
+   "file": "car_hatch.glb"
+  },
+  {
+   "id": "car_pickup",
+   "file": "car_pickup.glb"
+  },
+  {
+   "id": "car_sedan",
+   "file": "car_sedan.glb"
+  },
+  {
+   "id": "car_suv",
+   "file": "car_suv.glb"
+  },
+  {
+   "id": "car_wagon",
+   "file": "car_wagon.glb"
+  },
+  {
+   "id": "church",
+   "file": "church.glb",
+   "made": "sculta"
+  },
+  {
+   "id": "container_crane",
+   "file": "container_crane.glb"
+  },
+  {
+   "id": "container_ship",
+   "file": "container_ship.glb"
+  },
+  {
+   "id": "control_tower",
+   "file": "control_tower.glb"
+  },
+  {
+   "id": "corner_grocery",
+   "file": "corner_grocery.glb"
+  },
+  {
+   "id": "cow",
+   "file": "cow.glb"
+  },
+  {
+   "id": "diner",
+   "file": "diner.glb",
+   "made": "sculta"
+  },
+  {
+   "id": "douglas_fir_l",
+   "file": "douglas_fir_l.glb"
+  },
+  {
+   "id": "douglas_fir_m",
+   "file": "douglas_fir_m.glb"
+  },
+  {
+   "id": "douglas_fir_s",
+   "file": "douglas_fir_s.glb"
+  },
+  {
+   "id": "drawbridge",
+   "file": "drawbridge.glb"
+  },
+  {
+   "id": "driftwood",
+   "file": "driftwood.glb"
+  },
+  {
+   "id": "espresso_stand",
+   "file": "espresso_stand.glb"
+  },
+  {
+   "id": "event_dome",
+   "file": "event_dome.glb"
+  },
+  {
+   "id": "false_front_shop",
+   "file": "false_front_shop.glb"
+  },
+  {
+   "id": "fern",
+   "file": "fern.glb"
+  },
+  {
+   "id": "ferry",
+   "file": "ferry.glb"
+  },
+  {
+   "id": "ferry_terminal",
+   "file": "ferry_terminal.glb"
+  },
+  {
+   "id": "fire_station",
+   "file": "fire_station.glb",
+   "made": "sculta"
+  },
+  {
+   "id": "fish_shack",
+   "file": "fish_shack.glb"
+  },
+  {
+   "id": "fishing_boat",
+   "file": "fishing_boat.glb"
+  },
+  {
+   "id": "floating_bridge_segment",
+   "file": "floating_bridge_segment.glb"
+  },
+  {
+   "id": "food_truck",
+   "file": "food_truck.glb"
+  },
+  {
+   "id": "gas_station",
+   "file": "gas_station.glb"
+  },
+  {
+   "id": "gasworks_ruin",
+   "file": "gasworks_ruin.glb"
+  },
+  {
+   "id": "grange_hall",
+   "file": "grange_hall.glb"
+  },
+  {
+   "id": "great_wheel",
+   "file": "great_wheel.glb"
+  },
+  {
+   "id": "hangar",
+   "file": "hangar.glb"
+  },
+  {
+   "id": "hemlock",
+   "file": "hemlock.glb"
+  },
+  {
+   "id": "house_craftsman",
+   "file": "house_craftsman.glb"
+  },
+  {
+   "id": "house_foursquare",
+   "file": "house_foursquare.glb"
+  },
+  {
+   "id": "house_modern_box",
+   "file": "house_modern_box.glb"
+  },
+  {
+   "id": "house_ranch",
+   "file": "house_ranch.glb"
+  },
+  {
+   "id": "house_victorian",
+   "file": "house_victorian.glb"
+  },
+  {
+   "id": "houseboat_a",
+   "file": "houseboat_a.glb"
+  },
+  {
+   "id": "houseboat_b",
+   "file": "houseboat_b.glb"
+  },
+  {
+   "id": "houseboat_c",
+   "file": "houseboat_c.glb"
+  },
+  {
+   "id": "hydrant",
+   "file": "hydrant.glb"
+  },
+  {
+   "id": "light_rail_car",
+   "file": "light_rail_car.glb"
+  },
+  {
+   "id": "lighthouse",
+   "file": "lighthouse.glb"
+  },
+  {
+   "id": "locomotive",
+   "file": "locomotive.glb"
+  },
+  {
+   "id": "logging_truck",
+   "file": "logging_truck.glb"
+  },
+  {
+   "id": "lookout_tower",
+   "file": "lookout_tower.glb"
+  },
+  {
+   "id": "marina_shed",
+   "file": "marina_shed.glb"
+  },
+  {
+   "id": "market_hall",
+   "file": "market_hall.glb"
+  },
+  {
+   "id": "market_sign",
+   "file": "market_sign.glb"
+  },
+  {
+   "id": "meadow_flowers",
+   "file": "meadow_flowers.glb"
+  },
+  {
+   "id": "monorail_pylon",
+   "file": "monorail_pylon.glb"
+  },
+  {
+   "id": "monorail_train",
+   "file": "monorail_train.glb"
+  },
+  {
+   "id": "mountain_lodge",
+   "file": "mountain_lodge.glb"
+  },
+  {
+   "id": "mountain_silhouette",
+   "file": "mountain_silhouette.glb"
+  },
+  {
+   "id": "naval_ship",
+   "file": "naval_ship.glb"
+  },
+  {
+   "id": "needle_tower",
+   "file": "needle_tower.glb"
+  },
+  {
+   "id": "office_lowrise",
+   "file": "office_lowrise.glb"
+  },
+  {
+   "id": "olympics_range",
+   "file": "olympics_range.glb"
+  },
+  {
+   "id": "parking_garage",
+   "file": "parking_garage.glb"
+  },
+  {
+   "id": "pergola",
+   "file": "pergola.glb"
+  },
+  {
+   "id": "person_sitting",
+   "file": "person_sitting.glb"
+  },
+  {
+   "id": "person_standing",
+   "file": "person_standing.glb"
+  },
+  {
+   "id": "rainier_summit",
+   "file": "rainier_summit.glb"
+  },
+  {
+   "id": "red_cedar",
+   "file": "red_cedar.glb"
+  },
+  {
+   "id": "rest_area_building",
+   "file": "rest_area_building.glb",
+   "made": "sculta"
+  },
+  {
+   "id": "rhododendron",
+   "file": "rhododendron.glb"
+  },
+  {
+   "id": "sailboat",
+   "file": "sailboat.glb"
+  },
+  {
+   "id": "seaplane",
+   "file": "seaplane.glb"
+  },
+  {
+   "id": "shipyard_crane",
+   "file": "shipyard_crane.glb"
+  },
+  {
+   "id": "shop_victorian",
+   "file": "shop_victorian.glb"
+  },
+  {
+   "id": "stadium",
+   "file": "stadium.glb"
+  },
+  {
+   "id": "steel_bridge_truss",
+   "file": "steel_bridge_truss.glb"
+  },
+  {
+   "id": "street_clock",
+   "file": "street_clock.glb"
+  },
+  {
+   "id": "street_tree",
+   "file": "street_tree.glb"
+  },
+  {
+   "id": "streetlight_globe",
+   "file": "streetlight_globe.glb"
+  },
+  {
+   "id": "strip_mall",
+   "file": "strip_mall.glb"
+  },
+  {
+   "id": "suspension_deck_segment",
+   "file": "suspension_deck_segment.glb"
+  },
+  {
+   "id": "suspension_tower",
+   "file": "suspension_tower.glb"
+  },
+  {
+   "id": "totem_pole",
+   "file": "totem_pole.glb"
+  },
+  {
+   "id": "tower_artdeco",
+   "file": "tower_artdeco.glb"
+  },
+  {
+   "id": "tower_dark",
+   "file": "tower_dark.glb"
+  },
+  {
+   "id": "tower_office_midrise",
+   "file": "tower_office_midrise.glb"
+  },
+  {
+   "id": "townhouse_row",
+   "file": "townhouse_row.glb",
+   "made": "sculta"
+  },
+  {
+   "id": "tractor",
+   "file": "tractor.glb"
+  },
+  {
+   "id": "truck_delivery",
+   "file": "truck_delivery.glb"
+  },
+  {
+   "id": "tugboat",
+   "file": "tugboat.glb"
+  },
+  {
+   "id": "tunnel_portal",
+   "file": "tunnel_portal.glb"
+  },
+  {
+   "id": "van_delivery",
+   "file": "van_delivery.glb"
+  },
+  {
+   "id": "vine_maple",
+   "file": "vine_maple.glb"
+  },
+  {
+   "id": "volcano_backdrop",
+   "file": "volcano_backdrop.glb"
+  },
+  {
+   "id": "warehouse",
+   "file": "warehouse.glb"
+  }
+ ],
+ "held": []
+}
