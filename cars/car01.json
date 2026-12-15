@@ -1,0 +1,862 @@
+{
+ "id": "car01",
+ "kind": "light coupe with pop-up lamps and a rear wing",
+ "paintDefault": "#e9a605",
+ "paintDefaultNote": "body_tint base colour = the paint of the Tripo source; the game may set any paint on top",
+ "source": {
+  "file": "car01_tripo.glb",
+  "facesOriginal": 48802,
+  "textureOriginal": [
+   8192,
+   8192
+  ],
+  "scale": 4.3,
+  "fwdAxisInSource": "-Y (Blender import frame)",
+  "origin": "owner-made Tripo model (smart mesh), generated 2026-12-08: explosive-racing/tripo/car01/v01/car01_tripo.glb"
+ },
+ "axes": "glTF: +Y up, +Z = car front, +X = car left (right-handed, metres). Origin = (track centre, ground, wheelbase centre). Wheel nodes wheel_FL(+X,+Z) wheel_FR(-X,+Z) wheel_RL(+X,-Z) wheel_RR(-X,-Z) sit at the axle centre, unrotated: spin about local X, steer about local Y. LOD meshes are children: body/body_LOD0..2 and wheel_XX/wheel_XX_LOD0..2 (all exported visible; show one LOD per group).",
+ "length": 4.2978,
+ "width": 2.0122,
+ "height": 1.2779,
+ "bodyWidthNoMirrors": 1.9653,
+ "roofHeight": 1.2552,
+ "bounds": {
+  "min": [
+   -0.9862,
+   -0.0217,
+   -2.2319
+  ],
+  "max": [
+   1.026,
+   1.2562,
+   2.0658
+  ]
+ },
+ "wheelbase": 2.4606,
+ "trackFront": 1.6432,
+ "trackRear": 1.6531,
+ "frontAxleZ": 1.2303,
+ "rearAxleZ": -1.2303,
+ "wheels": {
+  "FL": {
+   "node": "wheel_FL",
+   "position": [
+    0.8216,
+    0.323,
+    1.2303
+   ],
+   "radius": 0.323,
+   "radiusFit": 0.323,
+   "width": 0.3103,
+   "treadWidth": 0.2727,
+   "rimRadius": 0.2422,
+   "facesFullRes": 3178,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 2753,
+    "wholeShells": 36,
+    "wholeShellFaces": 1693,
+    "taken": 2753,
+    "mixedShellFaces": 0,
+    "backToBody": 0,
+    "absorbedFromBody": 70
+   }
+  },
+  "FR": {
+   "node": "wheel_FR",
+   "position": [
+    -0.8216,
+    0.323,
+    1.2303
+   ],
+   "radius": 0.323,
+   "radiusFit": 0.323,
+   "width": 0.3103,
+   "treadWidth": 0.2839,
+   "rimRadius": 0.2422,
+   "facesFullRes": 4161,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 3702,
+    "wholeShells": 38,
+    "wholeShellFaces": 2064,
+    "taken": 3702,
+    "mixedShellFaces": 0,
+    "backToBody": 5,
+    "absorbedFromBody": 0
+   }
+  },
+  "RL": {
+   "node": "wheel_RL",
+   "position": [
+    0.8266,
+    0.3167,
+    -1.2303
+   ],
+   "radius": 0.3167,
+   "radiusFit": 0.3075,
+   "width": 0.312,
+   "treadWidth": 0.3061,
+   "rimRadius": 0.2375,
+   "facesFullRes": 3513,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 3136,
+    "wholeShells": 37,
+    "wholeShellFaces": 2800,
+    "taken": 3246,
+    "mixedShellFaces": 0,
+    "backToBody": 105,
+    "absorbedFromBody": 0
+   }
+  },
+  "RR": {
+   "node": "wheel_RR",
+   "position": [
+    -0.8266,
+    0.3167,
+    -1.2303
+   ],
+   "radius": 0.3167,
+   "radiusFit": 0.3075,
+   "width": 0.312,
+   "treadWidth": 0.2837,
+   "rimRadius": 0.2375,
+   "facesFullRes": 3988,
+   "steerDegInModel": 0.0,
+   "unsteered": false,
+   "cut": {
+    "strictFaces": 3441,
+    "wholeShells": 37,
+    "wholeShellFaces": 1903,
+    "taken": 3453,
+    "mixedShellFaces": 0,
+    "backToBody": 0,
+    "absorbedFromBody": 5
+   }
+  }
+ },
+ "massKg": 1300,
+ "chassisBox": {
+  "center": [
+   0.009,
+   0.705,
+   -0.0844
+  ],
+  "halfExtents": [
+   0.9826,
+   0.5502,
+   2.1432
+  ],
+  "note": "placeholder box: body x/z 0.5-99.5 percentile (mirrors trimmed), bottom = underside between the axles, top = roof (the wing is above it)"
+ },
+ "centerOfMass": {
+  "position": [
+   0.0,
+   0.4299,
+   -0.0844
+  ],
+  "note": "suggested start value: on the centreline, 25% of the chassis box height above its bottom, box centre fore/aft"
+ },
+ "faces": {
+  "body_LOD0": 34550,
+  "body_LOD1": 12000,
+  "body_LOD2": 6795,
+  "wheel_FL_LOD0": 2499,
+  "wheel_FL_LOD1": 499,
+  "wheel_FL_LOD2": 120,
+  "wheel_FR_LOD0": 2500,
+  "wheel_FR_LOD1": 499,
+  "wheel_FR_LOD2": 120,
+  "wheel_RL_LOD0": 2499,
+  "wheel_RL_LOD1": 500,
+  "wheel_RL_LOD2": 120,
+  "wheel_RR_LOD0": 2499,
+  "wheel_RR_LOD1": 499,
+  "wheel_RR_LOD2": 120
+ },
+ "facesTotalPerLod": {
+  "LOD0": 44547,
+  "LOD1": 13997,
+  "LOD2": 7275
+ },
+ "materials": [
+  {
+   "name": "body_tint",
+   "baseColorLinear": [
+    0.813,
+    0.3833,
+    0.0016
+   ],
+   "roughness": 0.42,
+   "metallic": 0.0,
+   "emissiveHint": null
+  },
+  {
+   "name": "trim",
+   "baseColorLinear": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "roughness": 0.62,
+   "metallic": 0.0,
+   "emissiveHint": null
+  },
+  {
+   "name": "glass",
+   "baseColorLinear": [
+    0.02,
+    0.028,
+    0.036
+   ],
+   "roughness": 0.08,
+   "metallic": 0.0,
+   "emissiveHint": null
+  },
+  {
+   "name": "headlight_emissive",
+   "baseColorLinear": [
+    0.57,
+    0.64,
+    0.75
+   ],
+   "roughness": 0.2,
+   "metallic": 0.0,
+   "emissiveHint": [
+    1.0,
+    0.95,
+    0.85
+   ]
+  },
+  {
+   "name": "taillight_emissive",
+   "baseColorLinear": [
+    0.42,
+    0.012,
+    0.01
+   ],
+   "roughness": 0.3,
+   "metallic": 0.0,
+   "emissiveHint": [
+    1.0,
+    0.05,
+    0.03
+   ]
+  },
+  {
+   "name": "plate",
+   "baseColorLinear": [
+    0.8,
+    0.8,
+    0.76
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "emissiveHint": null
+  },
+  {
+   "name": "rim",
+   "baseColorLinear": [
+    0.0806,
+    0.0543,
+    0.0191
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissiveHint": null
+  },
+  {
+   "name": "tyre",
+   "baseColorLinear": [
+    0.014,
+    0.014,
+    0.015
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emissiveHint": null
+  },
+  {
+   "name": "accent",
+   "baseColorLinear": [
+    0.5,
+    0.05,
+    0.04
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "emissiveHint": null
+  }
+ ],
+ "materialFaces": {
+  "body_LOD0": {
+   "body_tint": 11328,
+   "trim": 16649,
+   "glass": 3624,
+   "headlight_emissive": 790,
+   "taillight_emissive": 1884,
+   "plate": 275
+  },
+  "body_LOD1": {
+   "body_tint": 3704,
+   "trim": 5350,
+   "glass": 1411,
+   "headlight_emissive": 557,
+   "taillight_emissive": 906,
+   "plate": 72
+  },
+  "body_LOD2": {
+   "body_tint": 2045,
+   "trim": 3002,
+   "glass": 795,
+   "headlight_emissive": 390,
+   "taillight_emissive": 540,
+   "plate": 23
+  }
+ },
+ "flatColour": {
+  "note": "flat colours classified from the Tripo base-colour texture (paint / dark / accent / light per texture sample, majority per face), shells and zones decide lamps, plate, glass, underbody and wheel wells; no texture, no baked shading",
+  "textures": "none (flat material colours, no UVs exported)",
+  "stats": {
+   "shells": {
+    "trim": 189,
+    "plate": 2,
+    "taillight_emissive": 29,
+    "body_tint": 89,
+    "headlight_emissive": 6,
+    "accent": 10
+   },
+   "floorZ": 0.165,
+   "wellFaces": 84,
+   "underFaces": 3383,
+   "belt": 0.825,
+   "windowPanes": [
+    {
+     "side": "left",
+     "openArea": 0.014,
+     "paneFaces": 113,
+     "yRange": [
+      -0.358,
+      -0.073
+     ],
+     "zRange": [
+      0.892,
+      1.087
+     ],
+     "fitResidual": 0.007
+    },
+    {
+     "side": "left",
+     "openArea": 0.151,
+     "paneFaces": 587,
+     "yRange": [
+      -0.058,
+      0.722
+     ],
+     "zRange": [
+      0.817,
+      1.132
+     ],
+     "fitResidual": 0.0142
+    },
+    {
+     "side": "left",
+     "openArea": 0.003,
+     "paneFaces": 38,
+     "yRange": [
+      1.037,
+      1.112
+     ],
+     "zRange": [
+      0.817,
+      0.847
+     ],
+     "fitResidual": 0.0189
+    },
+    {
+     "side": "right",
+     "openArea": 0.171,
+     "paneFaces": 604,
+     "yRange": [
+      -0.043,
+      0.737
+     ],
+     "zRange": [
+      0.847,
+      1.132
+     ],
+     "fitResidual": 0.0103
+    },
+    {
+     "side": "right",
+     "openArea": 0.006,
+     "paneFaces": 64,
+     "yRange": [
+      0.662,
+      0.797
+     ],
+     "zRange": [
+      0.892,
+      0.922
+     ],
+     "fitResidual": 0.034
+    }
+   ],
+   "accent": "folded into trim (0.04 m2)",
+   "blotchesRemoved": 2,
+   "refinedFaces": 74557,
+   "linerFaces": 480,
+   "paneFaces": 1406,
+   "faces": {
+    "body_tint": 29213,
+    "trim": 35909,
+    "glass": 4312,
+    "headlight_emissive": 1891,
+    "taillight_emissive": 4747,
+    "plate": 371
+   },
+   "areaM2": {
+    "body_tint": 8.344,
+    "trim": 32.756,
+    "glass": 4.874,
+    "headlight_emissive": 0.17,
+    "taillight_emissive": 0.426,
+    "plate": 0.162
+   },
+   "paintLab": [
+    72.7,
+    13.8,
+    75.6
+   ]
+  },
+  "lod0": {
+   "facesBeforeFlatten": 76443,
+   "facesAfterFlatten": 51776,
+   "hiddenRemoved": 9556,
+   "seenOnlyFromOutsideRays": 592
+  }
+ },
+ "wheelVolumeCheck": {
+  "note": "after the wheel split: rim-coloured, barrel-like body faces inside each wheel volume were removed; rimLikeLeft = faces still close to the rim colour or hue (should be 0)",
+  "skipped": "rim colour Lab [28.7, 1.9, 19.4] too close to the dark trim of the wheel wells"
+ },
+ "tyreWidthPerAxle": {
+  "FLFR": [
+   0.3122,
+   0.3103
+  ],
+  "RLRR": [
+   0.3484,
+   0.312
+  ]
+ },
+ "wheelXSymmetry": {
+  "note": "left and right wheel centres of each axle at the mean |x| (moved after the body was built)",
+  "FLFR": {
+   "xBefore": [
+    0.8256,
+    -0.8176
+   ],
+   "x": 0.8216
+  },
+  "RLRR": {
+   "xBefore": [
+    0.8225,
+    -0.8306
+   ],
+   "x": 0.8266
+  }
+ },
+ "wellDrumCut": {
+  "note": "a tight drum around each tyre in the wheel well (part of the body shell) was removed inside the tyre envelope and under the axle; the wells got liners",
+  "FL": {
+   "facesRemoved": 124,
+   "areaCm2": 4682.3,
+   "underAxleCm2": 2037.4
+  },
+  "FR": {
+   "facesRemoved": 69,
+   "areaCm2": 3985.2,
+   "underAxleCm2": 1581.0
+  },
+  "RL": {
+   "facesRemoved": 99,
+   "areaCm2": 4894.0,
+   "underAxleCm2": 1467.5
+  },
+  "RR": {
+   "facesRemoved": 64,
+   "areaCm2": 4119.9,
+   "underAxleCm2": 674.4
+  }
+ },
+ "colourCleanup": {
+  "note": "LOD0: paint/trim/accent specks below minIslandCm2 merged into their surroundings; colour borders straightened within borderTolMm and relaxed along the surface; normals: area x angle weighted per panel, smoothed inside panels, hard at colour borders / open edges / creases over 35 deg",
+  "islandsRecoloured": 485,
+  "borderTolMm": 4.0,
+  "borderVerts": 2022,
+  "minIslandCm2": 12.0
+ },
+ "widthScale": 1.0,
+ "tyreWidthCap": {
+  "maxWidth": 0.36,
+  "capped": {},
+  "note": "outer face kept flush with the arch, excess taken off the inner side"
+ },
+ "lodBorders": {
+  "note": "colour borders simplified within the tolerance, then locked while the panels are decimated; LOD normals projected from the full body",
+  "LOD1": {
+   "borderTolMm": 6.0,
+   "borderVerts": 2954,
+   "islandsRecoloured": 120,
+   "mode": "borders locked",
+   "recolouredBySource": 67,
+   "foldedFacesTurned": 6
+  },
+  "LOD2": {
+   "borderTolMm": 12.0,
+   "borderVerts": 3252,
+   "islandsRecoloured": 451,
+   "mode": "borders locked",
+   "recolouredBySource": 85,
+   "foldedFacesTurned": 10,
+   "fromClosedBody": {
+    "target": 8540,
+    "hiddenCut": 1744,
+    "passes": 1,
+    "hiddenPartsDroppedFirst": {
+     "parts": 49,
+     "droppedParts": 15,
+     "hiddenFaces": 14,
+     "smallTrimParts": 15,
+     "smallTrimFaces": 1331,
+     "facesLeft": 50431
+    },
+    "facesTurnedOutward": 148
+   },
+   "cornerNormalsReset": 3001
+  }
+ },
+ "lamps": {
+  "head": [
+   [
+    0.7042,
+    0.4885,
+    1.8112
+   ],
+   [
+    -0.6835,
+    0.5022,
+    1.8153
+   ]
+  ],
+  "headRadius": [
+   0.104,
+   0.195
+  ],
+  "headNormal": [
+   [
+    0.377,
+    0.503,
+    0.778
+   ],
+   [
+    -0.378,
+    0.546,
+    0.748
+   ]
+  ],
+  "tail": [
+   [
+    0.8859,
+    0.4411,
+    -1.8136
+   ],
+   [
+    0.5525,
+    0.4397,
+    -2.1737
+   ],
+   [
+    0.5402,
+    0.6901,
+    -2.0628
+   ],
+   [
+    -0.5148,
+    0.6996,
+    -2.0641
+   ],
+   [
+    -0.5347,
+    0.4495,
+    -2.1742
+   ],
+   [
+    -0.8642,
+    0.4569,
+    -1.8055
+   ]
+  ],
+  "tailRadius": [
+   0.107,
+   0.107,
+   0.215,
+   0.212,
+   0.104,
+   0.108
+  ],
+  "tailNormal": [
+   [
+    0.91,
+    -0.086,
+    -0.406
+   ],
+   [
+    0.246,
+    0.078,
+    -0.966
+   ],
+   [
+    0.228,
+    0.125,
+    -0.966
+   ],
+   [
+    -0.207,
+    0.098,
+    -0.973
+   ],
+   [
+    -0.251,
+    0.071,
+    -0.965
+   ],
+   [
+    -0.928,
+    -0.058,
+    -0.368
+   ]
+  ],
+  "indicator": [
+   [
+    0.7784,
+    0.4903,
+    1.7693
+   ],
+   [
+    -0.7574,
+    0.5081,
+    1.7757
+   ],
+   [
+    0.9164,
+    0.4366,
+    -1.7523
+   ],
+   [
+    -0.8918,
+    0.4554,
+    -1.7538
+   ]
+  ],
+  "indicatorRadius": [
+   0.08,
+   0.112,
+   0.043,
+   0.041
+  ],
+  "indicatorNormal": [
+   [
+    0.377,
+    0.503,
+    0.778
+   ],
+   [
+    -0.378,
+    0.546,
+    0.748
+   ],
+   [
+    0.91,
+    -0.086,
+    -0.406
+   ],
+   [
+    -0.928,
+    -0.058,
+    -0.368
+   ]
+  ],
+  "indicatorCorners": [
+   "FL",
+   "FR",
+   "RL",
+   "RR"
+  ],
+  "reverse": [
+   [
+    0.5525,
+    0.4397,
+    -2.1737
+   ],
+   [
+    -0.5347,
+    0.4495,
+    -2.1742
+   ]
+  ],
+  "reverseRadius": [
+   0.107,
+   0.104
+  ],
+  "reverseNormal": [
+   [
+    0.246,
+    0.078,
+    -0.966
+   ],
+   [
+    -0.251,
+    0.071,
+    -0.965
+   ]
+  ],
+  "reverseCorners": [
+   "RL",
+   "RR"
+  ],
+  "reverseFrom": "inboard tail cluster of each side",
+  "note": "centres of the lamp clusters in car space (glTF frame, metres), radius = 95th percentile distance from the centre in the lamp plane, normal = facing direction; head/tail = main lamps, *Other = small extra lamps outside the lamp band (e.g. centre fog lamp); indicator / reverse = placed by rule (the textures paint no amber or white lenses): indicator = outboard edge of the outermost head/tail cluster of each corner (FL, FR, RL, RR), reverse = tailOther pair, else the inboard tail cluster per side, else the inboard edge of the tail cluster (RL, RR)"
+ },
+ "arches": {
+  "FL": {
+   "center": [
+    0.989,
+    0.323,
+    1.167
+   ],
+   "radius": 0.3457,
+   "wheelCenter": [
+    0.8216,
+    0.323,
+    1.2303
+   ],
+   "gapAboveTyre": 0.0227,
+   "lipInnerX": 0.964,
+   "wellClosed": false,
+   "linerAdded": true,
+   "fit": "centre at wheel height (free fit c y -1.155 z 0.220 r 0.432 implausible)"
+  },
+  "FR": {
+   "center": [
+    -0.9683,
+    0.323,
+    1.1712
+   ],
+   "radius": 0.3705,
+   "wheelCenter": [
+    -0.8216,
+    0.323,
+    1.2303
+   ],
+   "gapAboveTyre": 0.0475,
+   "lipInnerX": -0.9433,
+   "wellClosed": false,
+   "linerAdded": true,
+   "fit": "centre at wheel height (free fit c y -1.169 z 0.225 r 0.453 implausible)"
+  },
+  "RL": {
+   "center": [
+    1.0201,
+    0.3167,
+    -1.2762
+   ],
+   "radius": 0.3361,
+   "wheelCenter": [
+    0.8266,
+    0.3167,
+    -1.2303
+   ],
+   "gapAboveTyre": 0.0194,
+   "lipInnerX": 0.9756,
+   "wellClosed": true,
+   "linerAdded": true,
+   "fit": "centre at wheel height (free fit c y 1.242 z 0.477 r 0.259 implausible)"
+  },
+  "RR": {
+   "center": [
+    -0.9859,
+    0.3167,
+    -1.2759
+   ],
+   "radius": 0.3436,
+   "wheelCenter": [
+    -0.8266,
+    0.3167,
+    -1.2303
+   ],
+   "gapAboveTyre": 0.0269,
+   "lipInnerX": -0.9609,
+   "wellClosed": false,
+   "linerAdded": true,
+   "fit": "centre at wheel height (free fit c y 1.255 z 0.248 r 0.407 implausible)"
+  },
+  "note": "outer arch lip as a circle in the side plane (centre x = outer skin), wheel well faces inside it are trim; wellClosed = rays from the hub hit the body all round"
+ },
+ "levelling": {
+  "pitchDeg": -0.805,
+  "rollDeg": 1.127,
+  "yawDeg": 0.241,
+  "corrected": true,
+  "refitPitchDeg": 0.32,
+  "refitRollDeg": -0.502,
+  "axleSymmetry": {
+   "FLFR": {
+    "dy": -0.0012,
+    "dz": -0.0289,
+    "drG": 0.0017
+   },
+   "RLRR": {
+    "dy": 0.0305,
+    "dz": 0.0308,
+    "drG": 0.0
+   }
+  }
+ },
+ "warnings": [
+  "RL refitted from mirrored RR (first fit r=0.271 score=125 -> r=0.287 score=120)",
+  "RL refitted from mirrored RR (first fit r=0.280 score=123 -> r=0.297 score=118)"
+ ],
+ "strayVerticesDeleted": 0,
+ "license": "Owner-made Tripo model (generated by the owner 2026-12-08). Look-alike of a real car (Mazda RX-7 FD shape): fine for the prototype, check before a commercial release.",
+ "glbBytes": 2268200,
+ "renderPanels": [
+  "car01_a_front34.png",
+  "car01_b_rear34.png",
+  "car01_c_side.png",
+  "car01_d_front34_nowheels.png",
+  "car01_e_rear34_nowheels.png",
+  "car01_f_side_low_nowheels.png",
+  "car01_g_tint_red.png",
+  "car01_h_tint_blue.png",
+  "car01_i_lod1.png",
+  "car01_j_lod2.png",
+  "car01_v_lod2_rear15.png",
+  "car01_k_wheels_split.png",
+  "car01_l_side_circles.png",
+  "car01_m_FL_arch_nowheel.png",
+  "car01_n_FL_arch_wheel.png",
+  "car01_o_lod0_zebra.png",
+  "car01_p_lod1_zebra.png",
+  "car01_q_lod1_grazing.png",
+  "car01_r_top.png",
+  "car01_u_lod2_top.png",
+  "car01_t_lod_90m.png",
+  "car01_s_front.png"
+ ]
+}
